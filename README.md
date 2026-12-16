@@ -72,6 +72,7 @@ Its most useful admission: re-checking numbers it had already written was weaker
 ## What's in this repo
 
 - `claude_data_analyst_agent.ipynb`: the full notebook, with every prompt, the agent's audit trail and its postmortem
+- `docs/claude-managed-data-analyst-manual.pdf`: my 28-page step-by-step manual, from creating a Console account to validating the report, with screenshots, troubleshooting and recommended production controls
 
 To run it, add an Anthropic API key to Colab Secrets as `ANTHROPIC_API_KEY`, open the notebook in Google Colab and upload any CSV in step 4. Managed Agents was a beta API in September 2026, so names and parameters may have changed since.
 
@@ -81,7 +82,7 @@ To run it, add an Anthropic API key to Colab Secrets as `ANTHROPIC_API_KEY`, ope
 
 Adapted from Anthropic's cookbook [*Build a data analyst agent with Claude Managed Agents*](https://platform.claude.com/cookbook/managed-agents-data-analyst-agent). See also the [Managed Agents overview](https://platform.claude.com/docs/en/managed-agents/overview).
 
-Individual project for Data Analysis (MKT 382), M.S. in Marketing, Texas McCombs, Fall 2026. Delivered as a class presentation with a step-by-step implementation manual.
+Individual project for Data Analysis (MKT 382), M.S. in Marketing, Texas McCombs, Fall 2026. Delivered as a class presentation with a [step-by-step implementation manual](docs/claude-managed-data-analyst-manual.pdf).
 
 **Chantal Escartin** · [chantalescartin.com](https://chantalescartin.com) · [LinkedIn](https://www.linkedin.com/in/chantal-escartin/)
 
